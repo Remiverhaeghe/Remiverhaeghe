@@ -120,6 +120,25 @@ Captures faites par la CI sur un chantier fictif, à voir aussi dans la [section
 
 <p><img src="https://raw.githubusercontent.com/Remiverhaeghe/atelier/main/docs/captures/15-rampants.png" alt="Pièce sous rampants" width="160"> <img src="https://raw.githubusercontent.com/Remiverhaeghe/atelier/main/docs/captures/16-fenetre-bois.png" alt="Fenêtre bois sur mesure" width="160"> <img src="https://raw.githubusercontent.com/Remiverhaeghe/atelier/main/docs/captures/23-placard-rampant.png" alt="Placard sous rampant" width="160"> <img src="https://raw.githubusercontent.com/Remiverhaeghe/atelier/main/docs/captures/24-geste-scier.png" alt="Geste : scier droit" width="160"></p>
 
+### [home](https://github.com/Remiverhaeghe/home)
+
+Application Android qui suit la température et l'humidité de la maison à partir de
+thermo-hygromètres Bluetooth. Tout reste sur le téléphone, rien ne part sur Internet par défaut.
+
+- Lecture des capteurs ThermoPro TP357 en Bluetooth, relevé toutes les 5 minutes par un service Android, application fermée
+- Courbes par période, point de rosée, comparaison de deux périodes, alertes de gel et d'humidité
+- Widgets d'écran d'accueil, dont un plan d'étage coloré par température
+- Pilotage des climatisations Daikin, du poêle à pellets et de relais Wi-Fi sur le réseau privé de la maison
+- Journaux et rapport de problème déposés sur un ordinateur du réseau privé
+- Règles en Dart pur couvertes à plus de 95 % en CI, captures générées sur des données fictives
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+
+<p><img src="https://raw.githubusercontent.com/Remiverhaeghe/home/main/docs/captures/08-accueil.png" alt="Accueil de Home, sur des données fictives" width="160"> <img src="https://raw.githubusercontent.com/Remiverhaeghe/home/main/docs/captures/01-capteurs.png" alt="Liste des capteurs" width="160"> <img src="https://raw.githubusercontent.com/Remiverhaeghe/home/main/docs/captures/04-tendances.png" alt="Courbes de température et d'humidité" width="160"> <img src="https://raw.githubusercontent.com/Remiverhaeghe/home/main/docs/captures/10-plan.png" alt="Plan d'un étage coloré par température" width="160"></p>
+
 ### [secrets-audit](https://github.com/Remiverhaeghe/secrets-audit)
 
 Audit d'hygiène des secrets dans les dépôts git d'un dossier : fichiers sensibles suivis ou
