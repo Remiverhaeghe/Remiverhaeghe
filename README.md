@@ -123,12 +123,13 @@ Captures faites par la CI sur un chantier fictif, à voir aussi dans la [section
 ### [home](https://github.com/Remiverhaeghe/home)
 
 Application Android qui suit la température et l'humidité de la maison à partir de
-thermo-hygromètres Bluetooth. Tout reste sur le téléphone, rien ne part sur Internet par défaut.
+thermo-hygromètres Bluetooth. Tout reste sur le téléphone ; seules exceptions, choisies par l'utilisateur : la météo extérieure (Open-Meteo, désactivée au départ) et le compte Daikin Onecta.
 
 - Lecture des capteurs ThermoPro TP357 en Bluetooth, relevé toutes les 5 minutes par un service Android, application fermée
 - Courbes par période, point de rosée, comparaison de deux périodes, alertes de gel et d'humidité
 - Widgets d'écran d'accueil, dont un plan d'étage coloré par température
-- Pilotage des climatisations Daikin, du poêle à pellets et de relais Wi-Fi sur le réseau privé de la maison
+- Pilotage des climatisations Daikin (réseau privé de la maison ou cloud Onecta, avec un compteur de requêtes), du poêle à pellets et de relais Wi-Fi
+- Santé des capteurs : icône de pile lue dans l'annonce Bluetooth, alerte de pile faible, force du signal et estimation de l'autonomie ; analyses des courbes (refroidissement de nuit, décalage entre pièces)
 - Journaux et rapport de problème déposés sur un ordinateur du réseau privé
 - Règles en Dart pur couvertes à plus de 95 % en CI, captures générées sur des données fictives
 
