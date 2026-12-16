@@ -78,13 +78,14 @@ envoie une alerte par e-mail ou ntfy quand quelque chose manque.
 ### [cursus](https://github.com/Remiverhaeghe/cursus)
 
 Suivi des compétences d'apprentis, partagé entre l'école, l'entreprise d'accueil et l'apprenti.
-Réécriture personnelle, de zéro, d'un projet d'équipe de formation. La démo n'utilise que des
+Projet de fin d'études, conçu et développé seul, écrit de zéro. La démo n'utilise que des
 données fictives.
 
 - Référentiels de formation, promotions, évaluations datées de 0 à 4, progression par bloc et par compétence
 - Accès contrôlé par voters (un test par couple profil et donnée), double authentification TOTP, CSP avec nonce
 - 261 tests, 96 % de couverture, tests de mutation (99 %)
 - Symfony 8, PostgreSQL, FrankenPHP, Docker
+- Vérification web en CI avec Playwright : chaque page de chaque profil, rien ne déborde à 360 px, aucun défaut d'accessibilité sérieux relevé par axe-core
 - Visuel propre, celui d'un livret d'apprentissage : papier craie, encre verte, niveaux en tampons
 
 <p><img src="https://raw.githubusercontent.com/Remiverhaeghe/cursus/main/docs/captures/cursus-02-progression.png" alt="Progression d'un apprenti par bloc et par compétence" width="270"> <img src="https://raw.githubusercontent.com/Remiverhaeghe/cursus/main/docs/captures/cursus-07-ecole.png" alt="Tableau de bord de l'école" width="270"> <img src="https://raw.githubusercontent.com/Remiverhaeghe/cursus/main/docs/captures/cursus-04-echanges.png" alt="Échanges entre tuteur et apprenti sur les compétences" width="270"></p>
@@ -130,7 +131,8 @@ thermo-hygromètres Bluetooth. Tout reste sur le téléphone ; seules exceptions
 - Widgets d'écran d'accueil, dont un plan d'étage coloré par température
 - Pilotage des climatisations Daikin (réseau privé de la maison ou cloud Onecta, avec un compteur de requêtes, et réglage de la ventilation et du flux d'air), du poêle à pellets et de relais Wi-Fi
 - Santé des capteurs : icône de pile lue dans l'annonce Bluetooth, alerte de pile faible, force du signal et estimation de l'autonomie ; analyses des courbes (refroidissement de nuit, décalage entre pièces)
-- Journaux et rapport de problème déposés sur un ordinateur du réseau privé
+- Journaux et rapport de problème déposés sur un ordinateur du réseau privé ; leur analyse a fait trouver des défauts réels du relevé, corrigés avec un test
+- Accueil à blocs choisis : ce qui est en marche avec un interrupteur par clim, et chaque température dit si elle vient d'un capteur ou de la sonde de la clim, et de quand elle date
 - Règles en Dart pur couvertes à plus de 95 % en CI, captures générées sur des données fictives
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
@@ -139,6 +141,27 @@ thermo-hygromètres Bluetooth. Tout reste sur le téléphone ; seules exceptions
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
 <p><img src="https://raw.githubusercontent.com/Remiverhaeghe/home/main/docs/captures/08-accueil.png" alt="Accueil de Home, sur des données fictives" width="160"> <img src="https://raw.githubusercontent.com/Remiverhaeghe/home/main/docs/captures/01-capteurs.png" alt="Liste des capteurs" width="160"> <img src="https://raw.githubusercontent.com/Remiverhaeghe/home/main/docs/captures/04-tendances.png" alt="Courbes de température et d'humidité" width="160"> <img src="https://raw.githubusercontent.com/Remiverhaeghe/home/main/docs/captures/10-plan.png" alt="Plan d'un étage coloré par température" width="160"></p>
+
+### [jalon](https://github.com/Remiverhaeghe/jalon)
+
+Application Android qui tient les échéances du quotidien : abonnements et contrats, entretien
+de la maison et de la voiture, garanties, papiers de la famille. Pas de compte ni de serveur :
+tout reste sur le téléphone, et le seul envoi possible part, à la demande, vers un ordinateur
+du réseau privé de la maison.
+
+- Cadran des 60 prochains jours, rappels en notifications locales, coût de chaque abonnement par mois, par an et sur 10 ans
+- Papiers par dossier : ce qui manque mois par mois, scan de plusieurs pages, lecture des factures hors ligne (ML Kit), recherche dans le texte
+- Logements loués : lignes de la déclaration 2044, déficit foncier, micro-foncier ou réel, fiche de l'année en PDF, rappel de la date limite
+- Classeur en Python sur le PC : range les documents déposés, écarte les doublons, liste les manquants et prépare un fichier que l'appli importe
+- Verrou par code, sauvegarde chiffrée en AES-256-GCM, version web installable sur l'iPhone
+- Règles en Dart pur couvertes à plus de 95 % en CI, captures générées sur des données fictives
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+
+<p><img src="https://raw.githubusercontent.com/Remiverhaeghe/jalon/main/docs/captures/03-abonnement.png" alt="Fiche d'un abonnement : coût par mois, par an et sur 10 ans" width="160"> <img src="https://raw.githubusercontent.com/Remiverhaeghe/jalon/main/docs/captures/06-calendrier.png" alt="Calendrier mensuel des échéances" width="160"> <img src="https://raw.githubusercontent.com/Remiverhaeghe/jalon/main/docs/captures/05-economie.png" alt="Économies des résiliations" width="160"></p>
 
 ### [secrets-audit](https://github.com/Remiverhaeghe/secrets-audit)
 
