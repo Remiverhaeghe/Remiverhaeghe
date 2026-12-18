@@ -161,7 +161,7 @@ du réseau privé de la maison.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
-<p><img src="https://raw.githubusercontent.com/Remiverhaeghe/jalon/main/docs/captures/03-abonnement.png" alt="Fiche d'un abonnement : coût par mois, par an et sur 10 ans" width="160"> <img src="https://raw.githubusercontent.com/Remiverhaeghe/jalon/main/docs/captures/06-calendrier.png" alt="Calendrier mensuel des échéances" width="160"> <img src="https://raw.githubusercontent.com/Remiverhaeghe/jalon/main/docs/captures/05-economie.png" alt="Économies des résiliations" width="160"></p>
+<p><img src="https://raw.githubusercontent.com/Remiverhaeghe/jalon/main/docs/captures/01-accueil.png" alt="Accueil de Jalon : la roue des échéances et le coût par mois" width="160"> <img src="https://raw.githubusercontent.com/Remiverhaeghe/jalon/main/docs/captures/03-abonnement.png" alt="Fiche d'un abonnement : coût par mois, par an et sur 10 ans" width="160"> <img src="https://raw.githubusercontent.com/Remiverhaeghe/jalon/main/docs/captures/06-calendrier.png" alt="Calendrier mensuel des échéances" width="160"> <img src="https://raw.githubusercontent.com/Remiverhaeghe/jalon/main/docs/captures/05-economie.png" alt="Économies des résiliations" width="160"></p>
 
 ### [secrets-audit](https://github.com/Remiverhaeghe/secrets-audit)
 
